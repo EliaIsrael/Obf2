@@ -1,17 +1,5 @@
 #!/usr/bin/env python3
-"""
-Tower POC - transparent inspection proxy for Claude Code.
 
-Sits between Claude Code and the Anthropic API (an L1 "observe only" TWR-03),
-forwards every request unchanged, and records the full in/out so you can
-inspect prompts, tool calls and tool results in a browser.
-
-    python proxy.py
-    ANTHROPIC_BASE_URL=http://127.0.0.1:8787 claude
-    open http://127.0.0.1:8787/_tower
-
-Standard library only. No decisions are made: everything is released.
-"""
 import argparse
 import http.client
 import itertools
